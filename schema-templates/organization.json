@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "{{COMPANY_NAME}}",
+  "url": "{{WEBSITE_URL}}",
+  "logo": "{{LOGO_URL}}",
+  "description": "{{ONE_LINE_DESCRIPTION}}",
+  "foundingDate": "{{YEAR_FOUNDED}}",
+  "founder": { "@type": "Person", "name": "{{FOUNDER_NAME}}" },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "{{PHONE_WITH_COUNTRY_CODE}}",
+    "contactType": "customer service",
+    "areaServed": "{{AREA_SERVED}}",
+    "availableLanguage": ["English"]
+  },
+  "sameAs": [
+    "{{LINKEDIN_URL}}",
+    "{{FACEBOOK_URL}}",
+    "{{INSTAGRAM_URL}}"
+  ]
+}
