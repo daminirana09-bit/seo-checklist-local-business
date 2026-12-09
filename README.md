@@ -2,6 +2,7 @@
 
 A practical, step-by-step checklist to help local businesses rank higher on Google Search, Google Maps and AI search tools (ChatGPT, Gemini, Perplexity).
 
+> 🆕 **New:** the full 12-point [AI Search (AEO) Readiness Checklist](aeo-checklist.md) and copy-paste [JSON-LD schema templates](schema-templates/) for LocalBusiness, FAQPage and Organization.
 ## 1. Google Business Profile (GBP)
 - [ ] Claim and verify your profile
 - [ ] Exact business name (no keyword stuffing)
